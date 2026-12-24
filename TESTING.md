@@ -1,16 +1,16 @@
-﻿Testing
+﻿# Testing
 
-Manual testing was performed to check the input validation and calculation results of the application.
+This document contains the test cases used to verify input validation and calculation results.
 
 Test Cases
 
 | ID | Test | Expected Result | Status |
 |---|---|---|---|
-| TC-001 | Enter valid student information and marks | Correct total, average, and grade | Pending |
-| TC-002 | Enter letters, zero, or negative student ID | Invalid ID is rejected | Pending |
-| TC-003 | Enter an empty name or spaces only | User is asked to enter a valid name | Pending |
-| TC-004 | Enter letters, negative marks, or marks above 100 | Invalid marks are rejected | Pending |
-| TC-005 | Check grade boundaries | Correct grade is displayed | Pending |
+| TC-001 | Enter valid student information and marks | Correct total, average, and grade | Passed |
+| TC-002 | Enter letters, zero, or negative student ID | Invalid ID is rejected | Passed |
+| TC-003 | Enter an empty name or spaces only | User is asked to enter a valid name | Passed |
+| TC-004 | Enter letters, negative marks, or marks above 100 | Invalid marks are rejected | Passed |
+| TC-005 | Check grade boundaries | Correct grade is displayed | Passed |
 
 Test Environment
 
@@ -19,6 +19,10 @@ Test Environment
 - Language: C#
 - Framework: .NET 9
 
-Notes
+Test Summary
 
-Test statuses will be updated after testing the latest version of the application.
+- Total test cases: 5
+- Passed: 5
+- Failed: 0
+
+All test cases passed successfully.
